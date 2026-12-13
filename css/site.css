@@ -47,8 +47,8 @@ svg use { fill: currentColor; }
 
 /* ---------- 1 · wake ---------- */
 .wake { height: 340vh; position: relative; }
-.stage { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; }
-.wake .stage { background: #000; }
+.stage { overflow: hidden; }
+.wake .stage { position: sticky; top: 0; height: 100vh; height: 100svh; background: #000; }
 .cam { position: absolute; inset: 0; will-change: transform; }
 .cam .poster, .cam canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .cam .aura { mix-blend-mode: screen; }
@@ -98,18 +98,21 @@ svg use { fill: currentColor; }
 .hint { position: absolute; right: var(--gut); bottom: clamp(48px, 10vh, 110px); z-index: 3; color: rgba(255,255,255,.6); }
 @media (hover: none) { .hint { display: none; } }
 .air { --el: var(--air); } .water { --el: var(--water); } .earth { --el: var(--earth); } .fire { --el: var(--fire); }
-.air { height: 200vh; }
-.water .stage { height: 100vh; height: 100svh; }
+
+/* air: sticky wind scene */
+.air { height: 200vh; position: relative; }
+.air .stage { position: sticky; top: 0; height: 100vh; height: 100svh; }
 .air .wind { z-index: 1; }
 
 /* water: tide */
-.water { height: 200vh; }
-.water .stage { position: sticky; }
+.water { height: 200vh; position: relative; }
+.water .stage { position: sticky; top: 0; height: 100vh; height: 100svh; }
 .js .water .tide { clip-path: polygon(0 100%, 100% 100%, 100% 100%, 0 100%); }
 .water .whip { z-index: 1; }
 
 /* earth: pillars */
-.earth { height: 260vh; }
+.earth { height: 260vh; position: relative; }
+.earth .stage { position: sticky; top: 0; height: 100vh; height: 100svh; }
 .earth .bg img { opacity: .55; }
 .earth .copy { top: clamp(96px, 16vh, 160px); bottom: auto; }
 .pillars { position: absolute; left: var(--gut); right: var(--gut); bottom: 0; height: min(74%, calc(100% - clamp(96px, 16vh, 160px) - var(--display) - 118px)); display: flex; align-items: flex-end; gap: clamp(8px, 1.6vw, 24px); z-index: 3; }
@@ -126,8 +129,8 @@ svg use { fill: currentColor; }
 .dust { position: absolute; inset: 0; z-index: 4; pointer-events: none; }
 
 /* fire: burn */
-.fire { height: 220vh; }
-.fire .stage { position: sticky; }
+.fire { height: 220vh; position: relative; }
+.fire .stage { position: sticky; top: 0; height: 100vh; height: 100svh; }
 .fire .burn { z-index: 1; }
 .js .fire.gl .burn-fallback { visibility: hidden; }
 .js .fire:not(.gl) .burn-fallback { clip-path: inset(100% 0 0 0); }
@@ -170,7 +173,7 @@ svg use { fill: currentColor; }
 @media (max-width: 699px) { .foot { padding-bottom: calc(92px + env(safe-area-inset-bottom)); } .foot-row { padding-right: 0; } }
 
 /* ---------- reduced motion / no JS: finished static page ---------- */
-.reduce .wake { height: auto; } .reduce .wake .stage { position: relative; }
+.reduce .wake { height: auto; } .reduce .wake .stage { position: relative; height: 100svh; }
 .reduce .wake-copy, .reduce .balance .copy { opacity: 1; }
 .reduce .wake-cue, .reduce .wake-count { display: none; }
 .reduce .air, .reduce .water, .reduce .earth, .reduce .fire, .reduce .balance { height: auto; }
