@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bless Kimbi</title>
+  <meta name="description" content="Bless Kimbi — Web Developer, App Developer, UI/UX Designer & Creative.">
+  <meta name="soundtrack" content="/audio/soundtrack.m4a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400&family=Space+Grotesk:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════
+     NAV
+════════════════════════════════════════════════ -->
+<header id="nav" class="nav js">
+  <a href="#top" class="brand">
+    <!-- Mark: simple diamond glyph -->
+    <svg class="mark" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+      <path d="M9 1 L17 9 L9 17 L1 9 Z" stroke="currentColor" stroke-width="1.4" fill="none"/>
+      <circle cx="9" cy="9" r="2.2" fill="currentColor"/>
+    </svg>
+    Bless Kimbi
+  </a>
+  <nav aria-label="Sections">
+    <a href="#air"     data-el="air"   aria-label="UI/UX Design">
+      <svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M2 9 Q5 3 9 9 Q13 15 16 9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" fill="none"/></svg>
+    </a>
+    <a href="#water"   data-el="water" aria-label="Web Development">
+      <svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 12 Q6 6 9 12 Q12 18 15 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" fill="none"/><path d="M3 8 Q6 2 9 8 Q12 14 15 8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" fill="none"/></svg>
+    </a>
+    <a href="#earth"   data-el="earth" aria-label="App Development">
+      <svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><rect x="2" y="2" width="14" height="14" rx="2" stroke="currentColor" stroke-width="1.4"/><path d="M6 9h6M9 6v6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+    </a>
+    <a href="#fire"    data-el="fire"  aria-label="Motion & Creative">
+      <svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M9 16 C4 16 3 11 6 8 C6 11 8 11 8 11 C8 7 11 4 9 2 C13 4 15 9 12 13 C13 11 13 9 12 9 C13 13 11 16 9 16Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" fill="none"/></svg>
+    </a>
+    <a href="#hello" class="hello" aria-label="Say hello">Hello</a>
+  </nav>
+  <div class="comet" aria-hidden="true">
+    <div class="comet-line"></div>
+    <div class="comet-head"></div>
+  </div>
+</header>
+
+<!-- ═══════════════════════════════════════════════
+     01 · WAKE — hero image sequence
+════════════════════════════════════════════════ -->
+<section id="wake" class="wake">
+  <div class="stage">
+    <div class="cam">
+      <img class="poster" src="/seq/1920/00.webp" alt="Bless Kimbi" width="1920" height="1080">
+      <canvas class="seq"  aria-hidden="true"></canvas>
+      <canvas class="aura" aria-hidden="true"></canvas>
+    </div>
+    <div class="flash" aria-hidden="true"></div>
+
+    <div class="wake-top">
+      <div class="label wake-count">
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.2"/><path d="M8 5v3l2 2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+        Frame <span class="ct">00</span>
+      </div>
+    </div>
+
+    <div class="wake-copy">
+      <p class="label">
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2L14 14H2Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" fill="none"/></svg>
+        Bless Kimbi
+      </p>
+      <h1 class="display hero-title">Build it.<br>Design it.<br>Ship it.</h1>
+      <ul class="crafts" aria-label="Crafts">
+        <li>UI/UX Design</li>
+        <li>Web Development</li>
+        <li>App Development</li>
+        <li>Motion &amp; Creative</li>
+      </ul>
+    </div>
+
+    <p class="wake-cue label" aria-label="Scroll to begin">
+      <svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M7 2v10M3 8l4 4 4-4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="long">Scroll to enter</span>
+      <span class="short">Scroll</span>
+    </p>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     VOW
+════════════════════════════════════════════════ -->
+<section id="vow" class="vow">
+  <p class="label">
+    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="5" stroke="currentColor" stroke-width="1.2"/><circle cx="8" cy="8" r="1.5" fill="currentColor"/></svg>
+    00 — The four
+  </p>
+  <h2 class="display">The craftsman keeps four disciplines in balance. I keep four crafts.</h2>
+  <ul class="map" aria-label="Craft map">
+    <li style="--c:var(--air)">
+      <a href="#air">
+        <svg viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M4 14 Q8 6 14 14 Q20 22 24 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg>
+        <b>Air</b>
+        <span>UI/UX Design</span>
+      </a>
+    </li>
+    <li style="--c:var(--water)">
+      <a href="#water">
+        <svg viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M4 18 Q8 10 14 18 Q20 26 24 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"/><path d="M4 12 Q8 4 14 12 Q20 20 24 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg>
+        <b>Water</b>
+        <span>Web Development</span>
+      </a>
+    </li>
+    <li style="--c:var(--earth)">
+      <a href="#earth">
+        <svg viewBox="0 0 28 28" fill="none" aria-hidden="true"><rect x="4" y="4" width="20" height="20" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M10 14h8M14 10v8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <b>Earth</b>
+        <span>App Development</span>
+      </a>
+    </li>
+    <li style="--c:var(--fire)">
+      <a href="#fire">
+        <svg viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M14 24 C7 24 6 17 10 13 C10 17 13 17 13 17 C13 11 17 7 14 4 C20 7 22 14 18 20 C19 17 19 14 17 14 C19 20 16 24 14 24Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" fill="none"/></svg>
+        <b>Fire</b>
+        <span>Motion &amp; Creative</span>
+      </a>
+    </li>
+  </ul>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     01 · AIR — UI/UX Design (wind field canvas)
+════════════════════════════════════════════════ -->
+<section id="air" class="chapter air">
+  <div class="stage">
+    <div class="bg">
+      <img src="/img/air-2400.webp"
+           srcset="/img/air_v-720.webp 720w, /img/air-2400.webp 2400w"
+           sizes="100vw"
+           alt="" aria-hidden="true" width="2400" height="1350">
+    </div>
+    <canvas class="wind" aria-hidden="true"></canvas>
+    <div class="copy">
+      <p class="label">
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8 Q5 3 8 8 Q11 13 14 8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" fill="none"/></svg>
+        01 — Air
+      </p>
+      <h2 class="display">Intuition.</h2>
+      <p class="lede">UI/UX Design: experiences that feel effortless.</p>
+    </div>
+    <p class="hint label" aria-hidden="true">Move your cursor</p>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     02 · WATER — Web Development (tide + whip)
+════════════════════════════════════════════════ -->
+<section id="water" class="chapter water">
+  <div class="stage">
+    <div class="bg">
+      <img src="/img/water-2400.webp"
+           srcset="/img/water_v-720.webp 720w, /img/water-2400.webp 2400w"
+           sizes="100vw"
+           alt="" aria-hidden="true" width="2400" height="1350">
+    </div>
+    <div class="tide" aria-hidden="true"></div>
+    <canvas class="whip" aria-hidden="true"></canvas>
+    <div class="copy">
+      <p class="label">
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 12 Q6 6 9 12 Q12 18 15 12" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" fill="none"/></svg>
+        02 — Water
+      </p>
+      <h2 class="display">Flow.</h2>
+      <p class="lede">Web Development: code that flows to every screen.</p>
+    </div>
+    <p class="hint label" aria-hidden="true">Move your cursor</p>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     03 · EARTH — App Development (pillars)
+════════════════════════════════════════════════ -->
+<section id="earth" class="chapter earth">
+  <div class="stage">
+    <div class="bg">
+      <img src="/img/earth-2400.webp"
+           srcset="/img/earth_v-720.webp 720w, /img/earth-2400.webp 2400w"
+           sizes="100vw"
+           alt="" aria-hidden="true" width="2400" height="1350">
+    </div>
+    <div class="copy">
+      <p class="label">
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="2" y="2" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.2"/><path d="M6 8h4M8 6v4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+        03 — Earth
+      </p>
+      <h2 class="display">Foundation.</h2>
+      <p class="lede">App Development: solid, built to last.</p>
+    </div>
+    <div class="pillars" aria-hidden="true">
+      <div class="pillar" style="--h:.82"><span>const ui = f(user)</span></div>
+      <div class="pillar" style="--h:.68"><span>px → em → rem</span></div>
+      <div class="pillar" style="--h:.91"><span>git commit -m "ship"</span></div>
+      <div class="pillar" style="--h:.58"><span>O(1) load time</span></div>
+      <div class="pillar" style="--h:.75"><span>∞ iterations</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     04 · FIRE — Motion & Creative (WebGL burn)
+════════════════════════════════════════════════ -->
+<section id="fire" class="chapter fire">
+  <div class="stage">
+    <div class="bg burn-fallback">
+      <img src="/img/fire-2400.webp"
+           srcset="/img/fire_v-720.webp 720w, /img/fire-2400.webp 2400w"
+           sizes="100vw"
+           alt="" aria-hidden="true" width="2400" height="1350">
+    </div>
+    <canvas class="burn" aria-hidden="true"></canvas>
+    <div class="copy">
+      <p class="label">
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 15 C4 15 3 10 5 7 C5 10 7 10 7 10 C7 6 10 3 8 1 C12 3 13 8 10 12 C11 10 11 8 10 8 C11 12 9 15 8 15Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" fill="none"/></svg>
+        04 — Fire
+      </p>
+      <h2 class="display">Creation.</h2>
+      <p class="lede">Motion &amp; Creative: energy given visual shape.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     05 · BALANCE
+════════════════════════════════════════════════ -->
+<section id="balance" class="balance">
+  <div class="stage">
+    <img class="lotus" src="/img/lotus-800.webp" alt="" aria-hidden="true" width="800" height="800">
+    <div class="orbs" aria-hidden="true">
+      <span style="--c:var(--air)">
+        <svg viewBox="0 0 26 26" fill="none" aria-hidden="true"><path d="M3 13 Q7 6 13 13 Q19 20 23 13" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" fill="none"/></svg>
+      </span>
+      <span style="--c:var(--water)">
+        <svg viewBox="0 0 26 26" fill="none" aria-hidden="true"><path d="M3 17 Q7 9 13 17 Q19 25 23 17" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" fill="none"/><path d="M3 11 Q7 3 13 11 Q19 19 23 11" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" fill="none"/></svg>
+      </span>
+      <span style="--c:var(--earth)">
+        <svg viewBox="0 0 26 26" fill="none" aria-hidden="true"><rect x="4" y="4" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.4"/><path d="M9 13h8M13 9v8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+      </span>
+      <span style="--c:var(--fire)">
+        <svg viewBox="0 0 26 26" fill="none" aria-hidden="true"><path d="M13 22 C7 22 6 16 9 12 C9 16 12 16 12 16 C12 10 16 6 13 3 C19 6 21 13 17 18 C18 15 18 13 16 13 C18 18 15 22 13 22Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" fill="none"/></svg>
+      </span>
+      <div class="core" aria-hidden="true"></div>
+    </div>
+    <div class="copy">
+      <p class="label">05 — Balance</p>
+      <h2 class="display">Four crafts. One builder.</h2>
+      <p class="lede">Now: websites, apps, and interfaces that move.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     06 · HELLO
+════════════════════════════════════════════════ -->
+<section id="hello" class="hello">
+  <div class="tile" aria-hidden="true">
+    <svg viewBox="0 0 200 200" fill="none">
+      <circle cx="100" cy="100" r="90"/>
+      <circle cx="100" cy="100" r="60"/>
+      <circle cx="100" cy="100" r="30"/>
+      <g class="petals">
+        <path d="M100 10 Q120 55 100 100 Q80 55 100 10Z"/>
+        <path d="M190 100 Q145 120 100 100 Q145 80 190 100Z"/>
+        <path d="M100 190 Q80 145 100 100 Q120 145 100 190Z"/>
+        <path d="M10 100 Q55 80 100 100 Q55 120 10 100Z"/>
+        <path d="M163 37 Q133 83 100 100 Q117 54 163 37Z"/>
+        <path d="M163 163 Q117 130 100 100 Q147 117 163 163Z"/>
+        <path d="M37 163 Q70 117 100 100 Q83 147 37 163Z"/>
+        <path d="M37 37 Q83 54 100 100 Q54 83 37 37Z"/>
+      </g>
+    </svg>
+  </div>
+  <p class="label">06 — Hello</p>
+  <h2 class="display">Let's build something.</h2>
+  <p class="lede">I design and build digital experiences — web, mobile, and everything in between.</p>
+  <a href="mailto:hello@blesskimbi.com" class="cta magnetic">
+    Say hello
+    <svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M7 2v10M3 8l4 4 4-4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════════ -->
+<footer id="foot" class="foot">
+  <div class="word" aria-hidden="true">
+    <span>KIMBI</span>
+    <span class="lit">KIMBI</span>
+  </div>
+  <div class="label foot-row" style="display:flex;">
+    <span>© 2025 Bless Kimbi</span>
+    <span>UI/UX · Web · App · Creative</span>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════════
+     SOUND BUTTON
+════════════════════════════════════════════════ -->
+<button class="tune js" aria-pressed="false" aria-label="Play the soundtrack">
+  <svg class="tune-ring" viewBox="0 0 48 48" aria-hidden="true">
+    <circle class="track" cx="24" cy="24" r="21" pathLength="1"/>
+    <circle class="prog" cx="24" cy="24" r="21" pathLength="1"/>
+  </svg>
+  <span class="tune-bars" aria-hidden="true">
+    <i></i><i></i><i></i><i></i><i></i>
+  </span>
+  <span class="tune-label">
+    <b>Bless Kimbi</b>
+    <small class="tune-sub">Play the soundtrack</small>
+  </span>
+</button>
+
+<!-- ═══════════════════════════════════════════════
+     SCRIPTS
+════════════════════════════════════════════════ -->
+<script src="/vendor/gsap.min.js"></script>
+<script src="/vendor/ScrollTrigger.min.js"></script>
+<script src="/vendor/SplitText.min.js"></script>
+<script src="/vendor/lenis.min.js"></script>
+<script src="/vendor/kinema.min.js"></script>
+<script src="/vendor/flows.js"></script>
+<script src="/js/burn.js"></script>
+<script src="/js/site.js"></script>
+<script src="/js/sound.js"></script>
+
+</body>
+</html>
