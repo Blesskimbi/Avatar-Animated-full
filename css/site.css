@@ -90,7 +90,7 @@ svg use { fill: currentColor; }
 .chapter { position: relative; }
 .chapter .bg, .chapter .bg img, .chapter canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 .chapter .bg img { object-fit: cover; }
-.chapter .copy { position: absolute; left: var(--gut); bottom: clamp(48px, 10vh, 110px); display: grid; gap: 16px; z-index: 3; }
+.chapter .copy { position: absolute; left: var(--gut); bottom: clamp(48px, 10vh, 110px); display: grid; gap: 16px; z-index: 3; opacity: 1; }
 .chapter .copy .label { color: var(--ink); }
 .chapter .copy .lede { color: rgba(255,255,255,.78); }
 .chapter .stage::after { content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none;
@@ -151,6 +151,9 @@ svg use { fill: currentColor; }
 .balance .copy .lede { color: rgba(255,255,255,.84); }
 .balance .display { text-shadow: 0 2px 30px rgba(0,0,0,.8); font-size: clamp(40px, 6.6vw, 118px); max-width: 12ch; }
 .js .balance .copy { opacity: 0; }
+/* Chapter copy: hidden only after JS confirms scroll engine is running */
+.js-ready .chapter .copy { opacity: 0; transition: opacity .6s; }
+.js-ready .chapter .copy.visible { opacity: 1; }
 
 /* ---------- hello + footer ---------- */
 .hello { padding: clamp(120px, 22vh, 240px) var(--gut) 80px; display: grid; justify-items: center; text-align: center; gap: 28px; position: relative; }

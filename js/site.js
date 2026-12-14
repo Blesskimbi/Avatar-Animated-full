@@ -17,6 +17,20 @@ addEventListener('DOMContentLoaded', () => {
   gsap.registerPlugin(ScrollTrigger, SplitText);
   if (reduced) root.classList.add('reduce');
 
+  // ── Reveal chapter copy via IntersectionObserver — this is the reliable baseline.
+  //    Works regardless of whether Kinema's scroll bridge measures correctly.
+  const chapterCopies = $$('.chapter .copy, .balance .copy');
+  const revealIO = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); revealIO.unobserve(e.target); }
+    });
+  }, { threshold: 0.1 });
+  chapterCopies.forEach(el => revealIO.observe(el));
+
+  // ── Add js-ready once the scroll engine is confirmed running
+  //    so the CSS hide rule (.js-ready .chapter .copy) activates
+  setTimeout(() => root.classList.add('js-ready'), 100);
+
   // ---------- one clock ----------
   const S = K.smooth({ lerp: .09 });
   if (S.lenis) S.lenis.on('scroll', ScrollTrigger.update);
@@ -78,7 +92,7 @@ addEventListener('DOMContentLoaded', () => {
   const refresh = () => { br.measure(); ScrollTrigger.refresh(); };
   addEventListener('load', refresh); document.fonts && document.fonts.ready.then(refresh);
   Promise.race([document.fonts ? document.fonts.ready : 0, new Promise(r => setTimeout(r, 900))]).then(() => {
-    F.lineReveals('.vow .display, .chapter .display, .hello .display', { fades: '.vow .label, .map li, .chapter .lede, .hello .label' });
+    F.lineReveals('.vow .display, .hello .display', { fades: '.vow .label, .map li, .hello .label' });
     F.magnetic('.magnetic'); refresh();
   });
 
@@ -89,7 +103,7 @@ addEventListener('DOMContentLoaded', () => {
     const sec = $('#wake'), cam = $('.cam', sec), seqC = $('.seq', sec), auraC = $('.aura', sec), poster = $('.poster', sec);
     const flashEl = $('.flash', sec), copy = $('.wake-copy', sec), cue = $('.wake-cue', sec), ct = $('.ct', sec);
     const need = innerWidth * Math.min(devicePixelRatio || 1, 2);
-    const N = 61, dir = phone ? 'm' : need <= 1920 ? '1920' : '1920', IA = phone ? 1620 / 2144 : 3856 / 2144;
+    const N = 61, dir = phone ? 'm' : '1920', IA = phone ? 1620 / 2144 : 3856 / 2144;
     const tipY = [[0,.45],[10,.42],[20,.378],[30,.308],[40,.244],[50,.238],[60,.253]];
     const eyeL = [.441,.331], eyeR = [.554,.33], crop = 810/1072*1072/1928;
     const map01 = (u) => phone ? (u - (1 - crop) / 2) / crop : u;
@@ -347,7 +361,7 @@ addEventListener('DOMContentLoaded', () => {
     const measure = () => {
       const w = $('#wake'); wakeEnd = w.offsetTop+w.offsetHeight-2;
       max = Math.max(document.documentElement.scrollHeight-innerHeight,1);
-      spans = els.map(s => { const b=s.getBoundingClientRect(); return [s.id, s.offsetTop, s.offsetTop+s.offsetHeight]; });
+      spans = els.map(s => [s.id, s.offsetTop, s.offsetTop+s.offsetHeight]);
     };
     addEventListener('load', measure); addEventListener('resize', measure);
     return () => {
