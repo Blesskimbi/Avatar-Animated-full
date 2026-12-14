@@ -103,7 +103,7 @@ addEventListener('DOMContentLoaded', () => {
     const sec = $('#wake'), cam = $('.cam', sec), seqC = $('.seq', sec), auraC = $('.aura', sec), poster = $('.poster', sec);
     const flashEl = $('.flash', sec), copy = $('.wake-copy', sec), cue = $('.wake-cue', sec), ct = $('.ct', sec);
     const need = innerWidth * Math.min(devicePixelRatio || 1, 2);
-    const N = 61, dir = phone ? 'm' : '1920', IA = phone ? 1620 / 2144 : 3856 / 2144;
+    const N = 61, dir = '1920', IA = 3856 / 2144;
     const tipY = [[0,.45],[10,.42],[20,.378],[30,.308],[40,.244],[50,.238],[60,.253]];
     const eyeL = [.441,.331], eyeR = [.554,.33], crop = 810/1072*1072/1928;
     const map01 = (u) => phone ? (u - (1 - crop) / 2) / crop : u;
